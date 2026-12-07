@@ -21,7 +21,7 @@ h1,h2,h3{font-family:'Plus Jakarta Sans',Inter,system-ui,sans-serif;margin:0;col
 .rg-ad-wide{max-width:320px!important;height:100px!important}
 .rg-cards{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:20px 14px!important}
 .rg-card-t{font-size:15px!important}.rg-feat-t{font-size:16px!important}
-.rg-foot{gap:24px 32px!important}.rg-list{grid-template-columns:minmax(0,1fr)!important}
+.rg-foot{gap:24px 32px!important}.rg-list{grid-template-columns:minmax(0,1fr)!important}.rg-hero-img{flex:none!important;min-height:0!important;aspect-ratio:16/10}
 }
 </style>
 </head>
@@ -92,13 +92,14 @@ h1,h2,h3{font-family:'Plus Jakarta Sans',Inter,system-ui,sans-serif;margin:0;col
 
 <section aria-label="Manşet" style="display: flex; flex-wrap: wrap; gap: 28px; padding-bottom: 36px; border-bottom: 1px solid #E3E8E6">
 <article style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
-<img loading="lazy" src="img/manset2.webp" alt="Eczane rafından ilaç alan beyaz önlüklü eczacı" style="display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 10px; background: #E4EFEC; box-shadow: 0 1px 2px rgba(20, 32, 30, 0.06), 0 10px 24px -10px rgba(20, 32, 30, 0.28)">
+<img loading="lazy" class="rg-hero-img" src="img/manset2.webp" alt="Eczane rafından ilaç alan beyaz önlüklü eczacı" style="display: block; width: 100%; flex: 1 1 0; min-height: 340px; object-fit: cover; border-radius: 10px; background: #E4EFEC; box-shadow: 0 1px 2px rgba(20, 32, 30, 0.06), 0 10px 24px -10px rgba(20, 32, 30, 0.28)">
 <span style="color: #0E6B62; font-weight: 600; font-size: 13px; letter-spacing: 0.04em; text-transform: uppercase">Sektör</span>
 <h1 style="font-size: clamp(28px, 3.2vw, 42px); line-height: 1.15; letter-spacing: -0.01em"><a href="#">Eczanelerde dijital dönüşüm: Meslektaşlar ilk yılı değerlendirdi</a></h1>
 <p style="margin: 0; font-size: 17px; color: #3A4543; max-width: 680px">Reçeteden stok takibine, eczanede dijital araçların günlük işe etkisini farklı illerden eczacılara sorduk.</p>
 <span style="font-size: 13px; color: #5A6664">Haber Merkezi · 7 Aralık 2026 · 4 dk okuma</span>
 </article>
-<div style="flex: 1 1 420px; min-width: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 20px; align-content: start">
+<div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 20px">
 
 <article style="display: flex; flex-direction: column; gap: 8px">
 <img loading="lazy" src="img/f1-lab.webp" alt="Laboratuvarda deney tüpleriyle çalışan iki araştırmacı" style="display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; border-radius: 8px; background: #E4EFEC; box-shadow: 0 1px 2px rgba(20, 32, 30, 0.06), 0 10px 24px -10px rgba(20, 32, 30, 0.28)">
@@ -128,6 +129,17 @@ h1,h2,h3{font-family:'Plus Jakarta Sans',Inter,system-ui,sans-serif;margin:0;col
 <span style="font-size: 12px; color: #5A6664">4 Aralık 2026</span>
 </article>
 
+</div>
+<div style="border-top: 1px solid #E3E8E6; padding-top: 16px; display: flex; flex-direction: column; gap: 12px">
+<span style="font-weight: 700; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: #14201E">Çok okunanlar</span>
+
+<a href="#" style="display: flex; gap: 14px; align-items: baseline"><span style="flex: 0 0 22px; font-family: 'Plus Jakarta Sans', Inter, system-ui, sans-serif; font-weight: 800; font-size: 20px; line-height: 1; color: #0E6B62">1</span><span style="font-weight: 600; font-size: 15px; line-height: 1.4; color: #14201E">Eczanelerde yıl sonu sayımı için kontrol listesi</span></a>
+
+<a href="#" style="display: flex; gap: 14px; align-items: baseline"><span style="flex: 0 0 22px; font-family: 'Plus Jakarta Sans', Inter, system-ui, sans-serif; font-weight: 800; font-size: 20px; line-height: 1; color: #0E6B62">2</span><span style="font-weight: 600; font-size: 15px; line-height: 1.4; color: #14201E">Soğuk zincir ürünlerinde en sık yapılan saklama hataları</span></a>
+
+<a href="#" style="display: flex; gap: 14px; align-items: baseline"><span style="flex: 0 0 22px; font-family: 'Plus Jakarta Sans', Inter, system-ui, sans-serif; font-weight: 800; font-size: 20px; line-height: 1; color: #0E6B62">3</span><span style="font-weight: 600; font-size: 15px; line-height: 1.4; color: #14201E">Genç eczacıların en çok sorduğu 7 soru</span></a>
+
+</div>
 </div>
 </section>
 
